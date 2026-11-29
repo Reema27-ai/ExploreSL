@@ -1,0 +1,545 @@
+
+/* =====================================================
+   EXPLORESL — PREMIUM AIRPORT PICKUP EXPERIENCE
+===================================================== */
+
+:root {
+    --pickup-ocean: #073B50;
+    --pickup-deep: #052B3A;
+    --pickup-teal: #087F8C;
+    --pickup-lagoon: #16A6A0;
+    --pickup-gold: #D8B675;
+    --pickup-cream: #F6F4EC;
+    --pickup-white: #FFFFFF;
+    --pickup-muted: #75858B;
+    --pickup-border: #E4EAE8;
+    --pickup-green: #16865B;
+    --pickup-shadow: 0 18px 55px rgba(7, 59, 80, 0.08);
+}
+
+body:has(.airport-pickup-page) {
+    background: var(--pickup-cream);
+}
+
+.airport-pickup-page {
+    background:
+        radial-gradient(circle at 90% 10%, rgba(8, 127, 140, 0.05), transparent 25%),
+        var(--pickup-cream);
+    color: var(--pickup-ocean);
+    padding-bottom: 90px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.airport-pickup-page .container {
+    max-width: 1200px;
+}
+
+/* =====================================================
+   HERO — MATCH MEMBER DASHBOARD OVERVIEW
+===================================================== */
+
+.pickup-hero {
+    position: relative;
+    min-height: 270px;
+    display: flex;
+    align-items: center;
+    padding: clamp(27px, 5vw, 52px);
+    border-radius: 27px;
+    overflow: hidden;
+    color: white;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 34, 47, .94) 0%,
+            rgba(5, 48, 61, .79) 53%,
+            rgba(5, 48, 61, .16) 100%
+        ),
+        url('../images/sierra-leone-coast.jpg') center 48% / cover;
+    box-shadow: var(--pickup-shadow);
+}
+
+.pickup-hero .container {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+}
+
+.pickup-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 560px;
+}
+
+.pickup-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--pickup-gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+
+.pickup-eyebrow::before {
+    content: '';
+    width: 24px;
+    height: 1px;
+    background: var(--pickup-gold);
+}
+
+.pickup-hero h1 {
+    margin: 18px 0 11px;
+    color: #FFFFFF !important;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 600;
+    line-height: 1.13;
+}
+
+.pickup-hero h1 em {
+    color: var(--pickup-gold) !important;
+    font-weight: 500;
+}
+
+.pickup-hero p {
+    max-width: 430px;
+    margin: 0;
+    color: rgba(255, 255, 255, .76);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* =====================================================
+   PAGE INTRO
+===================================================== */
+
+.pickup-intro {
+    text-align: center;
+    max-width: 720px;
+    margin: 65px auto 38px;
+}
+
+.pickup-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: var(--pickup-ocean);
+    margin-bottom: 12px;
+}
+
+.pickup-intro p {
+    color: var(--pickup-muted);
+    line-height: 1.8;
+}
+
+/* =====================================================
+   PROGRESS STEPS
+===================================================== */
+
+.pickup-progress {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin: 0 0 35px;
+}
+
+.pickup-progress-step {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 12px;
+    background: white;
+    border: 1px solid var(--pickup-border);
+    border-radius: 14px;
+    color: var(--pickup-muted);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.pickup-progress-number {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--pickup-cream);
+    color: var(--pickup-ocean);
+    font-size: 12px;
+}
+
+.pickup-progress-step.active {
+    background: var(--pickup-ocean);
+    border-color: var(--pickup-ocean);
+    color: white;
+}
+
+.pickup-progress-step.active .pickup-progress-number {
+    background: var(--pickup-gold);
+    color: var(--pickup-deep);
+}
+
+/* =====================================================
+   FORM LAYOUT
+===================================================== */
+
+.pickup-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    align-items: start;
+    gap: 26px;
+}
+
+.pickup-section {
+    background: white;
+    border: 1px solid rgba(7, 59, 80, 0.06);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 22px;
+    box-shadow: var(--pickup-shadow);
+}
+
+.pickup-section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.pickup-section-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: #EAF5F2;
+    color: var(--pickup-teal);
+    font-size: 20px;
+}
+
+.pickup-section-heading h3 {
+    color: var(--pickup-ocean);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 0 0 5px;
+}
+
+.pickup-section-heading p {
+    color: var(--pickup-muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+/* =====================================================
+   FORM FIELDS
+===================================================== */
+
+.pickup-form label {
+    display: block;
+    color: var(--pickup-ocean);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.pickup-form .form-control {
+    width: 100%;
+    min-height: 51px;
+    border: 1px solid var(--pickup-border);
+    border-radius: 11px;
+    background: #FBFCFA;
+    color: var(--pickup-ocean);
+    padding: 13px 15px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    box-shadow: none;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.pickup-form textarea.form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.pickup-form .form-control:focus {
+    background: white;
+    border-color: var(--pickup-teal);
+    box-shadow: 0 0 0 4px rgba(8, 127, 140, 0.09);
+    outline: none;
+}
+
+.pickup-form .form-control::placeholder {
+    color: #A6B1B3;
+}
+
+.pickup-field {
+    margin-bottom: 21px;
+}
+
+/* =====================================================
+   VEHICLE CARDS
+===================================================== */
+
+.pickup-vehicle-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.pickup-vehicle-card {
+    position: relative;
+    display: block;
+    border: 1px solid var(--pickup-border);
+    border-radius: 16px;
+    padding: 20px;
+    background: #FCFDFB;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.pickup-vehicle-card:hover {
+    border-color: var(--pickup-teal);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(7, 59, 80, 0.08);
+}
+
+.pickup-vehicle-card:has(input:checked) {
+    border: 2px solid var(--pickup-teal);
+    background: #F0F8F5;
+    box-shadow: 0 8px 25px rgba(8, 127, 140, 0.1);
+}
+
+.pickup-vehicle-card input[type="radio"] {
+    accent-color: var(--pickup-teal);
+    width: 17px;
+    height: 17px;
+    margin-bottom: 14px;
+}
+
+.pickup-vehicle-icon {
+    font-size: 31px;
+    margin-bottom: 12px;
+}
+
+.pickup-vehicle-name {
+    display: block;
+    color: var(--pickup-ocean);
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.pickup-vehicle-description {
+    color: var(--pickup-muted);
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 13px;
+}
+
+.pickup-vehicle-capacity {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: var(--pickup-muted);
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.pickup-vehicle-price {
+    display: block;
+    color: var(--pickup-teal);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.pickup-vehicle-price small {
+    color: var(--pickup-muted);
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* =====================================================
+   SIDEBAR SUMMARY
+===================================================== */
+
+.pickup-summary {
+    position: sticky;
+    top: 25px;
+    background: var(--pickup-ocean);
+    color: white;
+    border-radius: 20px;
+    padding: 27px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px rgba(7, 59, 80, 0.18);
+}
+
+.pickup-summary::before {
+    content: '';
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border: 1px solid rgba(216, 182, 117, 0.2);
+    border-radius: 50%;
+    top: -90px;
+    right: -70px;
+}
+
+.pickup-summary h3 {
+    position: relative;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.pickup-summary > p {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.pickup-summary-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.13);
+    margin: 22px 0;
+}
+
+.pickup-summary-label {
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+}
+
+.pickup-summary-value {
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.pickup-summary-price {
+    color: var(--pickup-gold);
+    font-size: 30px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+.pickup-summary-note {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 11px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.pickup-submit {
+    width: 100%;
+    min-height: 57px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(120deg, var(--pickup-ocean), var(--pickup-teal));
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(8, 127, 140, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pickup-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(8, 127, 140, 0.28);
+}
+
+.pickup-submit:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =====================================================
+   SMALL DETAILS
+===================================================== */
+
+.pickup-trust-note {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--pickup-muted);
+    font-size: 11px;
+    line-height: 1.7;
+    margin-top: 17px;
+}
+
+.pickup-trust-note span {
+    color: var(--pickup-green);
+    font-size: 17px;
+}
+
+.pickup-page-alert {
+    border-radius: 12px;
+    padding: 15px 18px;
+    margin-bottom: 22px;
+}
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 991px) {
+
+    .pickup-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .pickup-summary {
+        position: static;
+        order: -1;
+    }
+
+    .pickup-progress {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .pickup-hero {
+        min-height: 250px;
+        padding: 28px 23px;
+        background-position: center;
+    }
+
+    .pickup-section {
+        padding: 21px;
+        border-radius: 16px;
+    }
+
+    .pickup-progress {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pickup-progress-step {
+        font-size: 10px;
+        padding: 11px 8px;
+    }
+
+    .pickup-vehicle-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pickup-intro {
+        margin: 42px auto 28px;
+    }
+
+    .pickup-intro h2 {
+        font-size: 29px;
+    }
+}

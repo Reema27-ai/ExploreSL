@@ -1,0 +1,327 @@
+
+/* =====================================================
+   EXPLORESL — AIRPORT PICKUP CONFIRMATION
+   Premium travel concierge experience
+===================================================== */
+
+.pickup-confirmation-page {
+    width: 100%;
+    padding: 15px 0 45px;
+}
+
+.pickup-confirmation-card {
+    position: relative;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 42px;
+    overflow: hidden;
+    border: 1px solid rgba(216, 182, 117, .25);
+    border-radius: 25px;
+    background:
+        radial-gradient(circle at 95% 5%, rgba(22, 166, 160, .09), transparent 30%),
+        #FFFFFF;
+    box-shadow: 0 15px 45px rgba(7, 59, 80, .07);
+}
+
+.pickup-confirmation-icon {
+    display: grid;
+    place-items: center;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(22, 134, 91, .15);
+    border-radius: 21px;
+    background: #E8F5ED;
+    color: #16865B;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.pickup-confirmation-eyebrow {
+    color: #A47D40;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.pickup-confirmation-card h1 {
+    margin: 13px 0;
+    color: #092B38;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.pickup-confirmation-card h1 em {
+    color: #087F8C;
+    font-weight: 500;
+}
+
+.pickup-confirmation-intro {
+    max-width: 530px;
+    margin: 0 0 28px;
+    color: #75858A;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* BOOKING REFERENCE */
+
+.pickup-confirmation-reference {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+    padding: 20px 23px;
+    border: 1px dashed rgba(216, 182, 117, .65);
+    border-radius: 15px;
+    background: #FBF8F0;
+}
+
+.pickup-confirmation-reference span {
+    color: #9B8157;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.pickup-confirmation-reference strong {
+    color: #092B38;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    letter-spacing: 1px;
+    overflow-wrap: anywhere;
+}
+
+/* STATUS */
+
+.pickup-confirmation-status {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+    margin-bottom: 30px;
+}
+
+.pickup-confirmation-status > div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    border: 1px solid rgba(7, 59, 80, .07);
+    border-radius: 13px;
+    background: #F5F8F6;
+}
+
+.pickup-confirmation-status span {
+    color: #849397;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .7px;
+    text-transform: uppercase;
+}
+
+.pickup-confirmation-status strong {
+    color: #087F8C;
+    font-size: 13px;
+}
+
+/* PICKUP DETAILS */
+
+.pickup-confirmation-details {
+    padding: 25px 0;
+    border-top: 1px solid rgba(7, 59, 80, .09);
+    border-bottom: 1px solid rgba(7, 59, 80, .09);
+}
+
+.pickup-confirmation-details h2 {
+    margin: 0 0 20px;
+    color: #092B38;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.pickup-confirmation-detail {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(7, 59, 80, .045);
+}
+
+.pickup-confirmation-detail:last-child {
+    border-bottom: none;
+}
+
+.pickup-confirmation-detail span {
+    color: #849397;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.pickup-confirmation-detail strong {
+    max-width: 60%;
+    color: #102D38;
+    font-size: 11px;
+    font-weight: 800;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+/* TOTAL */
+
+.pickup-confirmation-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 23px;
+    padding: 19px 21px;
+    border-radius: 14px;
+    background: linear-gradient(110deg, #092B38, #087F8C);
+}
+
+.pickup-confirmation-total span {
+    color: rgba(255, 255, 255, .78);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.pickup-confirmation-total strong {
+    color: #F1D7A6;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+/* IMPORTANT NOTE */
+
+.pickup-confirmation-note {
+    margin: 19px 0 0;
+    padding: 13px 15px;
+    border-left: 3px solid #D8B675;
+    border-radius: 5px;
+    background: #FBF8F0;
+    color: #85765C;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+/* ACTIONS */
+
+.pickup-confirmation-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.pickup-confirmation-actions a,
+.pickup-confirmation-error a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 45px;
+    padding: 0 20px;
+    border-radius: 11px;
+    font-size: 10px;
+    font-weight: 800;
+    transition: .25s ease;
+}
+
+.pickup-confirmation-primary {
+    border: 1px solid #092B38;
+    background: #092B38;
+    color: #FFFFFF;
+}
+
+.pickup-confirmation-primary:hover {
+    background: #087F8C;
+    border-color: #087F8C;
+    color: #FFFFFF;
+}
+
+.pickup-confirmation-secondary {
+    border: 1px solid rgba(7, 59, 80, .15);
+    background: #FFFFFF;
+    color: #092B38;
+}
+
+.pickup-confirmation-secondary:hover {
+    border-color: #087F8C;
+    color: #087F8C;
+}
+
+/* BOOKING NOT FOUND */
+
+.pickup-confirmation-error {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 45px 30px;
+    border: 1px solid rgba(7, 59, 80, .08);
+    border-radius: 22px;
+    background: #FFFFFF;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(7, 59, 80, .06);
+}
+
+.pickup-confirmation-error > span {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px;
+    border-radius: 18px;
+    background: #FBEAEA;
+    color: #B33B3B;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.pickup-confirmation-error h1 {
+    color: #092B38;
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+}
+
+.pickup-confirmation-error p {
+    margin-bottom: 23px;
+    color: #75858A;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.pickup-confirmation-error a {
+    background: #092B38;
+    color: #FFFFFF;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .pickup-confirmation-card {
+        padding: 25px 19px;
+        border-radius: 19px;
+    }
+
+    .pickup-confirmation-status {
+        grid-template-columns: 1fr;
+    }
+
+    .pickup-confirmation-detail {
+        gap: 12px;
+    }
+
+    .pickup-confirmation-total {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pickup-confirmation-actions {
+        flex-direction: column;
+    }
+
+    .pickup-confirmation-actions a {
+        width: 100%;
+    }
+}

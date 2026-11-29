@@ -1,0 +1,34 @@
+# Protect database credentials
+config.php
+
+# Local environment files
+.env
+.env.*
+
+# Dependencies and temporary files
+vendor/
+node_modules/
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local development files
+.idea/
+.vscode/
+# Database backups
+*.sql
+# Private member uploads
+uploads/community/*
+!uploads/community/.gitkeep
+
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+
+# Personal working notes
+LEARNING_NOTEBOOK.txt
+New Text Document*.txt
+# Uploaded profile pictures
+assets/images/profile-uploads/*
